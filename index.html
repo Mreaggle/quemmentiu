@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="description" content="Acompanhe em tempo real as checagens do debate presidencial, reunindo apurações de g1, Lupa, Estadão Verifica, Aos Fatos, Verifique os Fatos e mais fontes.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Quem mentiu?">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Quem mentiu? | Checagens do debate presidencial">
+<meta property="og:description" content="Acompanhe em tempo real as checagens do debate presidencial, reunindo apurações de g1, Lupa, Estadão Verifica, Aos Fatos, Verifique os Fatos e mais fontes.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Quem mentiu? | Checagens do debate presidencial">
+<meta name="twitter:description" content="Acompanhe em tempo real as checagens do debate presidencial, reunindo apurações de g1, Lupa, Estadão Verifica, Aos Fatos, Verifique os Fatos e mais fontes.">
+<title>Quem mentiu? | Debate da Globo</title>
+<script src="theme.js"></script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Pular para o conteúdo</a>
+
+<header class="masthead">
+  <div class="masthead-row">
+    <a class="brand" href="./" aria-label="Quem mentiu?, início">quem<span>mentiu</span><b>?</b></a>
+    <button id="search-toggle" class="search-pill" type="button" aria-expanded="false" aria-controls="search-panel">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <span id="search-pill-text">Buscar checagens</span>
+    </button>
+    <button id="theme-toggle" class="icon-button desktop-only" type="button" aria-label="Ativar modo claro" aria-pressed="true"></button>
+    <button id="about-toggle" class="icon-button desktop-only" type="button" aria-label="Sobre e fontes" aria-expanded="false" aria-controls="about-panel">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M12 11v5M12 8v.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span class="alert-count source-alert-count" hidden></span>
+    </button>
+  </div>
+  <nav id="tabs" class="tabs" aria-label="Debates"></nav>
+
+  <section id="search-panel" class="header-panel" aria-label="Busca e filtros avançados" hidden></section>
+  <section id="about-panel" class="header-panel about-panel" aria-label="Sobre e fontes" hidden>
+    <div id="sidebar"></div>
+    <footer class="site-footer"><strong>Quem mentiu?</strong><p>Agregador independente. Os vereditos pertencem aos veículos citados. Sem vínculo com a Globo ou com os demais veículos.</p></footer>
+  </section>
+</header>
+<div id="scrim" class="scrim" hidden></div>
+
+<div class="page-layout">
+  <div class="page-shell"><main id="main" tabindex="-1"></main></div>
+  <aside id="stats-rail" class="stats-rail" aria-label="Resumo de checagens por candidato"></aside>
+</div>
+
+<nav class="bottom-nav" aria-label="Navegação principal">
+  <button id="nav-home" type="button" aria-label="Início"></button>
+  <button id="nav-search" type="button" aria-label="Buscar"></button>
+  <button id="nav-about" type="button" aria-label="Sobre e fontes"><span class="alert-count source-alert-count" hidden></span></button>
+  <button id="nav-theme" type="button" aria-label="Ativar modo claro"></button>
+</nav>
+
+<div id="announcement" class="sr-only" role="status" aria-live="polite"></div>
+<div id="toast" role="status" hidden></div>
+<noscript><p>Ative o JavaScript para carregar as checagens. Consulte também o <a href="https://g1.globo.com/fato-ou-fake/">Fato ou Fake</a>.</p></noscript>
+</body>
+</html>
